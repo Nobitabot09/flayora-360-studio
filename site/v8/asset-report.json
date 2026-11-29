@@ -1,0 +1,227 @@
+[
+  {
+    "key": "mug",
+    "source": "mug.glb",
+    "source_size": 10609840,
+    "bytes": 121612,
+    "sha": "2d89fe231411f2749ad1caff606c795e89d12766",
+    "credits": {
+      "author": "whyniero (https://sketchfab.com/whyniero)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/mug-04d0553202d34b299bc0bf43025b6ef8",
+      "title": "Mug"
+    },
+    "meshes": [
+      {
+        "role": "MUG_INTERIOR",
+        "vertices": 384,
+        "original_triangles": 622,
+        "triangles": 622,
+        "bounds": [
+          [
+            -0.7465007901191711,
+            0.6594676971435547,
+            -0.746501088142395
+          ],
+          [
+            0.7465007901191711,
+            0.6994933485984802,
+            0.746500551700592
+          ]
+        ]
+      },
+      {
+        "role": "MUG_BODY",
+        "vertices": 2385,
+        "original_triangles": 4430,
+        "triangles": 4430,
+        "bounds": [
+          [
+            -0.8214192390441895,
+            -0.9700000286102295,
+            -0.8214195370674133
+          ],
+          [
+            1.613505482673645,
+            0.9700000286102295,
+            0.8214191794395447
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "tee",
+    "source": "tshirt.glb",
+    "source_size": 10935304,
+    "bytes": 5417392,
+    "sha": "a68fe7ee83f69f056f4b6414537fabb0bfa0594f",
+    "credits": {
+      "author": "Tabbuso (https://sketchfab.com/Tabbuso)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/tshirt-5a21282b2e454d1696547148f617d3d0",
+      "title": "Tshirt"
+    },
+    "meshes": [
+      {
+        "role": "SHIRT_CLOTH",
+        "vertices": 1910,
+        "original_triangles": 9010,
+        "triangles": 3145,
+        "bounds": [
+          [
+            -0.6337657570838928,
+            -1.1198961734771729,
+            -0.47947731614112854
+          ],
+          [
+            0.6965299844741821,
+            1.0737906694412231,
+            0.47520679235458374
+          ]
+        ]
+      },
+      {
+        "role": "SHIRT_CLOTH",
+        "vertices": 41482,
+        "original_triangles": 120680,
+        "triangles": 80306,
+        "bounds": [
+          [
+            -1.0462390184402466,
+            -1.1138604879379272,
+            -0.4795832931995392
+          ],
+          [
+            1.0468900203704834,
+            1.0798646211624146,
+            0.4835783839225769
+          ]
+        ]
+      },
+      {
+        "role": "SHIRT_CLOTH",
+        "vertices": 37266,
+        "original_triangles": 120164,
+        "triangles": 71290,
+        "bounds": [
+          [
+            -1.0802958011627197,
+            -1.0317425727844238,
+            -0.484014630317688
+          ],
+          [
+            1.0802963972091675,
+            1.1198573112487793,
+            0.484014630317688
+          ]
+        ]
+      },
+      {
+        "role": "SHIRT_CLOTH",
+        "vertices": 43207,
+        "original_triangles": 123426,
+        "triangles": 86705,
+        "bounds": [
+          [
+            -0.6958337426185608,
+            -1.1198506355285645,
+            -0.48324742913246155
+          ],
+          [
+            0.6997519731521606,
+            1.0801359415054321,
+            0.13164106011390686
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "key": "frame",
+    "source": "3d_architecture__photo_frame.glb",
+    "source_size": 240380,
+    "bytes": 70696,
+    "sha": "39407683758d1a37ecadd28faf7ec94fce78c91c",
+    "credits": {
+      "author": "Dylan Dreyer Varsics (https://sketchfab.com/d.varsics)",
+      "license": "CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)",
+      "source": "https://sketchfab.com/3d-models/3d-architecture-photo-frame-33bedcb0e2064a3a97c19658e254af74",
+      "title": "3D Architecture | Photo frame"
+    },
+    "meshes": [
+      {
+        "role": "FRAME_GLASS",
+        "vertices": 24,
+        "original_triangles": 10,
+        "triangles": 10,
+        "bounds": [
+          [
+            -0.6783749461174011,
+            -0.9874285459518433,
+            0.015099653974175453
+          ],
+          [
+            0.6793394684791565,
+            0.9874274134635925,
+            0.023216798901557922
+          ]
+        ]
+      },
+      {
+        "role": "FRAME_MAT",
+        "vertices": 32,
+        "original_triangles": 24,
+        "triangles": 24,
+        "bounds": [
+          [
+            -0.678857147693634,
+            -0.9874285459518433,
+            0.006198469083756208
+          ],
+          [
+            0.678857147693634,
+            0.9874285459518433,
+            0.006724621634930372
+          ]
+        ]
+      },
+      {
+        "role": "FRAME_ART",
+        "vertices": 4,
+        "original_triangles": 2,
+        "triangles": 2,
+        "bounds": [
+          [
+            -0.5773590207099915,
+            -0.8859304189682007,
+            0.006198469083756208
+          ],
+          [
+            0.5773590207099915,
+            0.8859304189682007,
+            0.006198597140610218
+          ]
+        ]
+      },
+      {
+        "role": "FRAME_BODY",
+        "vertices": 1604,
+        "original_triangles": 2074,
+        "triangles": 2074,
+        "bounds": [
+          [
+            -0.7714285850524902,
+            -1.0800000429153442,
+            -0.02849242091178894
+          ],
+          [
+            0.7714285850524902,
+            1.0800000429153442,
+            0.02849242091178894
+          ]
+        ]
+      }
+    ]
+  }
+]
