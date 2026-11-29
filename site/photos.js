@@ -1,0 +1,1 @@
+window.FLAYORA_PHOTOS = {};
