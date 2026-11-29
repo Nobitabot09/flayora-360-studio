@@ -1,9 +1,9 @@
 /* Signature 07.4 — scroll entrance motion. Content is visible without JavaScript. */
 .scroll-reveal { --reveal-distance: 38px; --reveal-delay: 0ms; --reveal-duration: 720ms; }
-.scroll-reveal.reveal-ready { opacity: 0; translate: 0 var(--reveal-distance); }
-.scroll-reveal.reveal-shown { opacity: 1; translate: 0 0; transition: opacity var(--reveal-duration) cubic-bezier(.2,.75,.22,1) var(--reveal-delay), translate var(--reveal-duration) cubic-bezier(.16,1,.3,1) var(--reveal-delay); }
+.scroll-reveal.reveal-ready { opacity: 0; transform: translate3d(0,var(--reveal-distance),0); }
+.scroll-reveal.reveal-shown { opacity: 1; transform: translate3d(0,0,0); transition: opacity var(--reveal-duration) cubic-bezier(.25,.7,.3,1) var(--reveal-delay), transform var(--reveal-duration) cubic-bezier(.22,.75,.25,1) var(--reveal-delay); }
 .scroll-reveal.reveal-card { --reveal-distance: 26px; --reveal-duration: 640ms; }
-.scroll-reveal:focus-within { opacity: 1!important; translate: none!important; transition: none!important; }
-body.motion-paused .scroll-reveal, body.motion-paused .scroll-reveal.reveal-ready {opacity:1!important;translate:none!important;transition:none!important}
-@media(max-width:620px){.scroll-reveal{--reveal-distance:25px;--reveal-duration:560ms}.scroll-reveal.reveal-card{--reveal-distance:18px;--reveal-duration:500ms}}
-@media(prefers-reduced-motion:reduce),print{.scroll-reveal,.scroll-reveal.reveal-ready,.scroll-reveal.reveal-shown{opacity:1!important;translate:none!important;transition:none!important}}
+.scroll-reveal:focus-within { opacity: 1!important; transform:none!important; transition: none!important; }
+body.motion-paused .scroll-reveal, body.motion-paused .scroll-reveal.reveal-ready {opacity:1!important;transform:none!important;transition:none!important}
+@media(max-width:620px){.scroll-reveal{--reveal-distance:22px;--reveal-duration:660ms}.scroll-reveal.reveal-card{--reveal-distance:16px;--reveal-duration:580ms}}
+@media(prefers-reduced-motion:reduce),print{.scroll-reveal,.scroll-reveal.reveal-ready,.scroll-reveal.reveal-shown{opacity:1!important;transform:none!important;transition:none!important}}
