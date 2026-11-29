@@ -1,12 +1,3 @@
-# Flayora 360 Studio — Signature Edition 06
+# Flayora 360 Studio — Signature 07
 
-Independent, static 3D product studio and quote-request demonstration. All code and media are isolated in `site/`. No existing Flayora deployment, database, storage binding, or repository is required at runtime.
-
-## Deployment
-Connect **only** `Nobitabot09/flayora-360-studio` to a new Cloudflare Pages project `flayora-360-studio`. Production branch `main`, framework None, no build command, output `site`. No environment variables, payment credentials or bindings are required. Alternatively open `site/index.html` locally.
-
-## Scope
-24 catalogue snapshot products; individual scenes; 360-degree interaction; six concept videos; local artwork personalisation; comparison; saved items; local bag; printable quote request. No live stock or payment, no automatic enquiry submission, no user account or server database. Source product photography is not included; model renders are conceptual. Review product rights, specifications, business terms, supplier contact, and actual photography before commercial launch. The public demo is noindex by default; it is not access-controlled.
-
-## Privacy
-Artwork is local/in memory, bag persists locally, request form resets on close. Downloaded quote requests may contain information entered by the customer; share intentionally. No tracking or third-party runtime network calls. Never commit customer artwork or secrets.
+Independent static site deployed from site/ on Cloudflare Pages. V7 adds photography-first shop and product detail pages for 24 products, 54 locally hosted JPEG entries copied from the existing catalogue through read-only retrieval. Source record prices, descriptions, specifications, occasions and product flags are a snapshot, not live inventory. Reservation/customer fields excluded. SVG placeholders and two repeated image slots omitted. Existing Flayora sites, databases and repositories are not written to or used at runtime. The existing 360 models and six concept films remain illustrative, not physically scanned products. No unrelated web product imagery is presented as Flayora merchandise. Verify rights to source/supplier imagery before resale or broad marketing. No payment, server-side orders, real-time inventory or automatic transmission of quote requests. To host, publish site/ with no build command.
