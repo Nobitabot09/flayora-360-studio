@@ -1,0 +1,3 @@
+# V8.1 — creator-supplied models
+
+Experimental branch only. The three uploaded Sketchfab assets were adapted for Flayora (normalized coordinates, fitted print regions, new materials; shirt geometry simplified). See asset-report.json for sizes, source links and original creator attribution. All three source assets carry CC BY 4.0 metadata. Three.js r160 remains MIT licensed. Shirt geometry is served as eight verified gzip pieces, reconstructed on demand by the viewer; Download adapted GLB yields the decoded geometry. Uploaded personalisation photos stay in browser memory. Models and artwork are illustrative, not measured physical scans or print proofs. Existing production storefront remains untouched.
