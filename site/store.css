@@ -101,3 +101,5 @@ header .home-arrow+.brand{margin-right:auto}
 #stage.led-preview.led-lit #viewer,.hero-embed.led-lit #viewer{filter:drop-shadow(0 0 11px #ffbb5eaa) drop-shadow(0 0 27px #ffa04466)}
 .hero #stage.led-lit .halo{background:radial-gradient(ellipse,#ffcc7a66,transparent 70%)}
 @media(max-width:650px){.hero #ledSwitch{min-height:38px;padding:7px 10px}.workspace #ledSwitch{bottom:32px}}
+
+#ledSwitch[aria-checked] span{color:inherit!important;font:600 13px/1.15 system-ui;opacity:1;letter-spacing:normal}
