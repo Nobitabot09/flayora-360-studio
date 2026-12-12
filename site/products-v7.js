@@ -677,11 +677,11 @@ window.FLAYORA_CATALOGUE_V7 = [
   },
   {
     "code": "FL-116",
-    "name": "LED PHOTO FRAME",
+    "name": "LED Photo Frame",
     "category": "Frames",
     "section": "Gifts & Personalized Items",
     "price": 349,
-    "desc": "GET LIGHT TO YOUR PHOTO WITH LED PHOTO FRAME",
+    "desc": "See your favourite portrait in a warm backlit A4 landscape frame. Switch the light on and off to compare both looks.",
     "specs": "MATERIAL- WOODEN-POLLYCARBONATE\nSIZE- A4",
     "colors": [
       "WOOD"
@@ -698,17 +698,18 @@ window.FLAYORA_CATALOGUE_V7 = [
     ],
     "studio": {
       "type": "frame",
-      "title": "Hold the|moment.",
-      "bg": "#9a8955",
-      "deep": "#342c21",
-      "accent": "#fff4bd",
+      "title": "Light up|a memory.",
+      "bg": "#705039",
+      "deep": "#1e1523",
+      "accent": "#ffe5af",
       "color": "#352f31",
       "material": "Frames",
-      "use": "Catalogue item",
+      "use": "Personalised / A4",
       "opts": [
-        "Confirm size with Flayora"
+        "A4"
       ],
-      "detailed": false
+      "detailed": true,
+      "fabric": "#292321"
     }
   },
   {
