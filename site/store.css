@@ -62,3 +62,25 @@ body[data-page] .actions{flex-wrap:wrap}
  .hero #selectedQuote{margin-left:5px;padding:10px}
  .request-actions>*{flex:1 1 100%}
 }
+
+#storyViewport{width:100%;height:clamp(300px,34vw,490px);display:grid;place-items:center;margin-top:14px;min-width:0;overflow:hidden}
+#storyFit{position:relative;overflow:hidden;border-radius:7px;transition:opacity .2s ease;box-shadow:0 9px 26px #0002}
+#storyImage{position:absolute;display:block;max-width:none;max-height:none;object-fit:fill}
+.story-grid .story-art{min-width:0}
+#storyPhotos img{object-fit:contain}
+.store-contact{font-size:13px;line-height:1.8;overflow-wrap:anywhere;letter-spacing:normal;margin:12px 0}
+.store-contact a{display:block;color:inherit;text-decoration:underline;text-underline-offset:3px}
+header .home-arrow{display:inline-grid;place-items:center;flex:0 0 42px;height:42px;border:1px solid #242c2938;border-radius:50%;color:#20332c}
+header .home-arrow:hover{background:#e4dfd4}
+header .home-arrow+.brand{margin-right:auto}
+@media(max-width:650px){
+ #storyViewport{height:clamp(246px,84vw,390px)}
+ header:has(.home-arrow){gap:6px;padding:0 10px}
+ header .home-arrow+.brand{font-size:22px;gap:5px}
+ header .home-arrow+.brand img{width:26px}
+ header .home-arrow~a:last-child{font-size:12px}
+}
+@media(max-width:355px){header .home-arrow+.brand img{display:none}}
+.mobile-performance .hero .scenery,.mobile-performance .hero .stage{isolation:isolate}
+.mobile-performance .hero .viewercontrols{z-index:7}
+.mobile-performance .hero .glb-load{transition:opacity .18s ease}

@@ -314,7 +314,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Lamps",
       "use": "Catalogue item",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -352,7 +352,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Keychains",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -389,7 +389,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Keychains",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -425,7 +425,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Flex & Banners",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -460,7 +460,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Business Cards",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -499,7 +499,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Mugs",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": true
     }
@@ -533,7 +533,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Mugs",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": true
     }
@@ -567,7 +567,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Mugs",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": true
     }
@@ -601,7 +601,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Cushions",
       "use": "Catalogue item",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -637,7 +637,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Cushions",
       "use": "Catalogue item",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -670,7 +670,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "MOUSE PAD",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -706,7 +706,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Frames",
       "use": "Catalogue item",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -740,18 +740,18 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "POSTER",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
   },
   {
     "code": "FL-118",
-    "name": "CUSTOMIZED JERSIES",
+    "name": "Customised Team Jersey",
     "category": "T-Shirts",
     "section": "Gifts & Personalized Items",
     "price": 319,
-    "desc": "GET YOUR TEAM CUSTOMIZED JERSY",
+    "desc": "Add your team colours, names and numbers to a custom jersey.",
     "specs": "MATERIAL- POLLYSTER/ NOKIA/ SARENA\nSIZE- ALL\nBEST QUALITY AND MATERIAL",
     "colors": [],
     "occasions": [],
@@ -774,18 +774,30 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "T-Shirts",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "S",
+        "M",
+        "L",
+        "XL",
+        "Other size – specify below"
       ],
-      "detailed": false
+      "detailed": true,
+      "fabric": "#267b87",
+      "printCrop": [
+        0.328,
+        0.242,
+        0.674,
+        0.869
+      ],
+      "photoIndex": 1
     }
   },
   {
     "code": "FL-119",
-    "name": "ONE PIECE JERSY",
+    "name": "One Piece Jersey",
     "category": "T-Shirts",
     "section": "Gifts & Personalized Items",
     "price": 449,
-    "desc": "BEST QUALITY ONE PIECE JERS",
+    "desc": "A printed jersey available in M, L and XL.",
     "specs": "MATERIAL- SUMMER AND WINTER FRIENDLY\nSIZE- M/L/XL",
     "colors": [],
     "occasions": [],
@@ -808,9 +820,19 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "T-Shirts",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "M",
+        "L",
+        "XL"
       ],
-      "detailed": false
+      "detailed": true,
+      "fabric": "#f2f1ed",
+      "printCrop": [
+        0.264,
+        0.341,
+        0.68,
+        0.702
+      ],
+      "photoIndex": 0
     }
   },
   {
@@ -840,7 +862,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Lamps",
       "use": "Catalogue item",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
@@ -874,7 +896,7 @@ window.FLAYORA_CATALOGUE_V7 = [
       "material": "Lamps",
       "use": "Personalised / enquiry",
       "opts": [
-        "Discuss requirements"
+        "Confirm size with Flayora"
       ],
       "detailed": false
     }
