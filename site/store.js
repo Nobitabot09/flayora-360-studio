@@ -5,6 +5,15 @@
     button.setAttribute('aria-expanded',String(open));
     button.textContent=open?'Hide options −':'View options ＋';
   }
+  panel.addEventListener('click',event=>{
+    if(event.target.closest('button')){
+      expand(false);
+      button.focus({preventScroll:true});
+    }
+  });
+  document.addEventListener('pointerdown',event=>{
+    if(!panel.hidden&&!panel.contains(event.target)&&!button.contains(event.target))expand(false);
+  });
   button.onclick=()=>expand(panel.hidden);
   document.addEventListener('keydown',event=>{
     if(event.key==='Escape'&&!panel.hidden){expand(false);button.focus()}
