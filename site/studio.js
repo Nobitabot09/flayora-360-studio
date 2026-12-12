@@ -2,7 +2,6 @@
 const D=window.FLAYORA_CATALOGUE_V7.map(({code,name,category,price,desc,status,studio})=>({code,name,cat:category,price,desc,status,...studio}));
 const $=id=>document.getElementById(id), PI=Math.PI, TAU=PI*2, clamp=(v,a,b)=>Math.min(b,Math.max(a,v)), norm=v=>{let l=Math.hypot(...v)||1;return v.map(x=>x/l)}, cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]], sub=(a,b)=>a.map((v,i)=>v-b[i]), addv=(a,b)=>a.map((v,i)=>v+b[i]), scale=(a,s)=>a.map(v=>v*s), rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)/255);
 const mobilePerf=/Android/i.test(navigator.userAgent)||(matchMedia('(pointer: coarse)').matches&&Math.min(screen.width,screen.height)<=900);const suppliedGLB=d=>d.detailed;
-const lightConnection=!!navigator.connection?.saveData||['slow-2g','2g','3g'].includes(navigator.connection?.effectiveType);
 if(mobilePerf)document.body.classList.add('mobile-performance');const canvas=$('view'), gl=canvas.getContext('webgl',{alpha:true,antialias:!mobilePerf,premultipliedAlpha:false,preserveDrawingBuffer:true,powerPreference:mobilePerf?'low-power':'default'});
 // Offline CPU rasterizer for browsers without WebGL: projects real mesh triangles,
 // resolves occlusion with a per-pixel depth buffer, and shades textured surfaces.
