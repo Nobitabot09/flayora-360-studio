@@ -1,0 +1,52 @@
+/* Shared storefront controls */
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+#selectedQuote{margin:6px 0 6px 8px;min-height:44px}
+#viewOptions{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);width:min(94%,345px);padding:12px;background:#211d2bf5;color:white;border:1px solid #ffffff55;border-radius:18px;text-align:center;box-shadow:0 10px 28px #0003}
+#viewOptions button{font-size:12px;min-height:38px;min-width:38px}
+#viewOptions .motion-toggle{margin-top:8px}
+#viewTools{padding:7px 14px;font-size:12px;background:#0002;color:white;border:1px solid #fff6;border-radius:24px}
+.photo-backup{background-color:#292534!important}
+.photo-backup>*{background:#211d2b;color:white;padding:8px}
+.proof-mini{display:block;max-width:110px;max-height:86px;border-radius:6px;margin-bottom:8px}
+#items .line,.request-line,.request-actions,.dialogbuttons{flex-wrap:wrap;overflow-wrap:anywhere;gap:9px}
+#items .line>div:first-child{flex:1 1 175px;min-width:0}
+#items .line small{display:block;line-height:1.5}
+#requestWhatsApp,.design-order button.primary{background:#214e3c;color:white;border:0;padding:14px 18px;border-radius:8px;font-weight:600}
+.design-order{display:grid;gap:14px;margin:18px 0;padding:16px;background:#eeeae1;color:#232820;border-radius:14px}
+.design-order label{font-size:14px;line-height:1.5}
+.design-order select,.design-order textarea,.design-order input[type=number]{display:block;box-sizing:border-box;width:100%;font:inherit;background:white;color:inherit;padding:10px;border:1px solid #ccc6bd;border-radius:6px;margin-top:4px}
+.design-order small{line-height:1.55;letter-spacing:normal;text-transform:none;font-size:13px}
+.design-order output:empty{display:none}
+body:not(.hero-embed) .workspace aside{min-width:0}
+body[data-page] .actions{flex-wrap:wrap}
+@media(max-width:900px){
+ .hero .nav center,.hero #filmNav,.hero #shop{display:none}
+ .hero .navright{margin-left:auto;align-items:center;gap:5px}
+ .hero .navright :is(a,button){white-space:nowrap;min-height:40px;font-size:12px;padding:7px 9px!important}
+ .hero .nav .logo{font-size:25px;letter-spacing:-1.7px;gap:3px}
+ .hero .nav .logo img{width:25px;height:25px}
+ .hero .nav{margin:0 4%;padding:10px 0}
+ .hero .navright #wishBtn{font-size:0}
+ .hero #wishBtn:before{content:'♡';font-size:19px}
+ .hero #wishBtn[aria-pressed=true]:before{content:'♥'}
+ .hero .viewercontrols .hint{font-size:10px}
+ .hero .viewercontrols .rotation-row{gap:4px;width:100%}
+ .hero .viewercontrols :is(#spin,#reset,#rotatePad){min-height:42px;padding:6px 8px}
+ .hero .stage{grid-template-rows:minmax(0,1fr) 112px}
+ .hero .copy{padding-bottom:12px}
+ .hero .copy p{font-size:15px;line-height:1.5}
+ .hero .hero-arrow{min-width:40px;min-height:40px}
+ .navlinks{flex-wrap:wrap;gap:9px}
+ .bar{gap:9px;flex-wrap:wrap}
+ .bar .navlinks a{font-size:12px}
+ dialog[open]{max-width:94vw;box-sizing:border-box;max-height:90dvh;overflow:auto}
+ dialog :is(input,textarea,select){max-width:100%;box-sizing:border-box;font-size:16px}
+ .hero .extra-actions button{min-height:40px}
+}
+@media(max-width:375px){
+ .hero .nav .logo img,.hero .rotate-pad svg{display:none}
+ .hero .navright :is(a,button){padding:6px!important}
+ .hero .viewercontrols :is(#spin,#reset,#rotatePad){padding:5px}
+ .hero .nav .logo{font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{transition-duration:0s!important;animation-duration:0s!important}}
